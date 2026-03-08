@@ -1,0 +1,412 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\apprealeye2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:apprealeye2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\kamerasec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:kamerasec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\yuzler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:yuzler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\kayitekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:kayitekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\anaekran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:anaekran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\klasorsecimi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:klasorsecimi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\guvenlikesyasecimi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:guvenlikesyasecimi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\yuzler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:yuzler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\klasorsecimi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:klasorsecimi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\guvenlikesyasecimi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:guvenlikesyasecimi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\girisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:girisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\anaekran.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:anaekran.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\anaekran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:anaekran.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\hataekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:hataekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\hataekrani2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:hataekrani2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\girisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:girisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\kamerasec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:kamerasec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|c:\\users\\yavuz\\desktop\\apprealeye2\\hataekrani2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:hataekrani2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\hataekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C9E17C0-7511-4A26-820E-6E8AC1374E4A}|ApprealEye2.csproj|solutionrelative:hataekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 206,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AnaEkran.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\AnaEkran.cs",
+              "RelativeDocumentMoniker": "AnaEkran.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\AnaEkran.cs*",
+              "RelativeToolTip": "AnaEkran.cs*",
+              "ViewState": "AgIAALEAAAAAAAAAAAAAwNUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T07:53:48.812Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AnaEkran.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\AnaEkran.cs",
+              "RelativeDocumentMoniker": "AnaEkran.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\AnaEkran.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "AnaEkran.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T06:21:26.266Z",
+              "IsPinned": true,
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppState.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\AppState.cs",
+              "RelativeDocumentMoniker": "AppState.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\AppState.cs*",
+              "RelativeToolTip": "AppState.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T16:44:56.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T16:14:04.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AnaEkran.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\AnaEkran.Designer.cs",
+              "RelativeDocumentMoniker": "AnaEkran.Designer.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\AnaEkran.Designer.cs",
+              "RelativeToolTip": "AnaEkran.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T08:18:34.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GuvenlikEsyaSecimi.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\GuvenlikEsyaSecimi.cs",
+              "RelativeDocumentMoniker": "GuvenlikEsyaSecimi.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\GuvenlikEsyaSecimi.cs*",
+              "RelativeToolTip": "GuvenlikEsyaSecimi.cs*",
+              "ViewState": "AgIAACcAAAAAAAAAAADwv0cAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T07:11:26.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "KameraSec.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\KameraSec.cs",
+              "RelativeDocumentMoniker": "KameraSec.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\KameraSec.cs",
+              "RelativeToolTip": "KameraSec.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T07:06:08.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HataEkrani2.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\HataEkrani2.cs",
+              "RelativeDocumentMoniker": "HataEkrani2.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\HataEkrani2.cs",
+              "RelativeToolTip": "HataEkrani2.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T07:04:58.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HataEkrani2.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\HataEkrani2.cs",
+              "RelativeDocumentMoniker": "HataEkrani2.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\HataEkrani2.cs [Tasar\u0131m]",
+              "RelativeToolTip": "HataEkrani2.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T07:03:00.971Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GirisEkrani.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\GirisEkrani.cs",
+              "RelativeDocumentMoniker": "GirisEkrani.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\GirisEkrani.cs",
+              "RelativeToolTip": "GirisEkrani.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T07:02:27.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HataEkrani.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\HataEkrani.cs",
+              "RelativeDocumentMoniker": "HataEkrani.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\HataEkrani.cs",
+              "RelativeToolTip": "HataEkrani.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T06:59:31.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HataEkrani.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\HataEkrani.cs",
+              "RelativeDocumentMoniker": "HataEkrani.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\HataEkrani.cs [Tasar\u0131m]",
+              "RelativeToolTip": "HataEkrani.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T06:52:53.096Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KayitEkrani.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\KayitEkrani.cs",
+              "RelativeDocumentMoniker": "KayitEkrani.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\KayitEkrani.cs",
+              "RelativeToolTip": "KayitEkrani.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA7wBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T06:48:52.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Yuzler.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\Yuzler.cs",
+              "RelativeDocumentMoniker": "Yuzler.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\Yuzler.cs*",
+              "RelativeToolTip": "Yuzler.cs*",
+              "ViewState": "AgIAAEgAAAAAAAAAAAA4wHIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T06:18:48.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Yuzler.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\Yuzler.cs",
+              "RelativeDocumentMoniker": "Yuzler.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\Yuzler.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "Yuzler.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T06:16:28.069Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "KlasorSecimi.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\KlasorSecimi.cs",
+              "RelativeDocumentMoniker": "KlasorSecimi.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\KlasorSecimi.cs*",
+              "RelativeToolTip": "KlasorSecimi.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T06:15:38.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KlasorSecimi.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\KlasorSecimi.cs",
+              "RelativeDocumentMoniker": "KlasorSecimi.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\KlasorSecimi.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "KlasorSecimi.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T03:50:20.576Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GuvenlikEsyaSecimi.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\GuvenlikEsyaSecimi.cs",
+              "RelativeDocumentMoniker": "GuvenlikEsyaSecimi.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\GuvenlikEsyaSecimi.cs [Tasar\u0131m]*",
+              "RelativeToolTip": "GuvenlikEsyaSecimi.cs [Tasar\u0131m]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T03:44:39.353Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GirisEkrani.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\GirisEkrani.cs",
+              "RelativeDocumentMoniker": "GirisEkrani.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\GirisEkrani.cs [Tasar\u0131m]",
+              "RelativeToolTip": "GirisEkrani.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T03:41:12.3Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KameraSec.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\KameraSec.cs",
+              "RelativeDocumentMoniker": "KameraSec.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\KameraSec.cs [Tasar\u0131m]",
+              "RelativeToolTip": "KameraSec.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T03:31:16.591Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApprealEye2.csproj",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\ApprealEye2.csproj",
+              "RelativeDocumentMoniker": "ApprealEye2.csproj",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\ApprealEye2.csproj",
+              "RelativeToolTip": "ApprealEye2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-12T02:57:45.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T21:06:59.408Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Yavuz\\Desktop\\ApprealEye2\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T21:26:24.812Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
